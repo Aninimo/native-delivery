@@ -1,5 +1,7 @@
 # Welcome to your Expo app 👋
 
+<img width="1737" height="964" alt="Captura de tela" src="https://github.com/user-attachments/assets/5726befa-9a4b-4d46-9398-70b3d34266c2" />
+
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
 ## Get started
